@@ -1,0 +1,9 @@
+# Notas internas: ficam só no computador
+/MASTER.md
+/marca/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
